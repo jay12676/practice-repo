@@ -1,0 +1,6 @@
+streamlit
+requests
+whisper
+sounddevice
+numpy
+reportlab
